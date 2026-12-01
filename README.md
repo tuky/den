@@ -309,3 +309,15 @@ activation time. Clean does not mean applied. nix-darwin records the timestamp i
 `/var/db/den/last-activation`; older installations show “not recorded” until switched.
 No network requests run at shell startup. Low battery or disk space produces a
 warning; `NO_COLOR` disables warning color. Nested non-login shells stay quiet.
+
+## Zsh Tab completion
+
+Type `den sw<Tab>` to complete a command and `den switch m<Tab>` to complete
+the MacBook host. Terraform, Linear, Sentry, LiveKit (`lk`), and `uvx` use
+their own completers. Go, Node.js, direnv, and Claude Code use Carapace.
+The standalone `docker-compose` command uses Docker's Compose completion.
+
+For GitHub, type `gh repo clone pixoloGmbH/<Tab>` or start typing the repository
+name before pressing Tab. This queries the active GitHub host using your current
+`gh` login and includes private repositories you can access. Other owners work
+the same way. All other `gh` commands keep their standard completions.

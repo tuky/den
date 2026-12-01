@@ -1,4 +1,4 @@
-{ ... }:
+{ pkgs, ... }:
 
 let
   commonShellConfig = ''
@@ -21,6 +21,19 @@ let
   '';
 in
 {
+  home.packages = [
+    pkgs.carapace
+    (pkgs.runCommand "den-zsh-completions" { } ''
+      dest="$out/share/zsh/site-functions"
+      mkdir -p "$dest"
+      for tool in go node direnv claude; do
+        ${pkgs.carapace}/bin/carapace "$tool" zsh > "$dest/_den_$tool"
+      done
+      ${pkgs.uv}/bin/uvx --generate-shell-completion zsh > "$dest/_uvx"
+      ${pkgs.livekit-cli}/bin/lk completion zsh > "$dest/_lk"
+    '')
+  ];
+
   programs.starship = {
     enable = true;
     settings = {
@@ -52,7 +65,10 @@ in
 
   programs.zsh = {
     enable = true;
-    initContent = commonShellConfig + builtins.readFile ../scripts/greeting.zsh;
+    initContent = commonShellConfig + ''
+      # Load gh's function before wrapping it. Its autoload file registers itself.
+      source ${pkgs.github-cli}/share/zsh/site-functions/_gh
+    '' + builtins.readFile ../scripts/completions.zsh + builtins.readFile ../scripts/greeting.zsh;
     syntaxHighlighting.enable = true;
     history = {
       size = 10000;
