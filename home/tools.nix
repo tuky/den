@@ -29,6 +29,7 @@
     wget
     unzip
     htop
+    imagemagick
 
     # AI
     inputs.codex-cli-nix.packages.${pkgs.stdenv.hostPlatform.system}.default

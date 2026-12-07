@@ -84,6 +84,7 @@ The current shared configuration includes:
 - GitHub SSH configuration using `~/.ssh/id_ed25519_github`;
 - direnv with nix-direnv integration;
 - tmux, jq, yq, curl, and wget;
+- ImageMagick (`magick`) for command-line image processing;
 - Go, Node.js, Python, and `uv`;
 - Docker CLI tools, Terraform, `gcloud`, and `gh`.
 
