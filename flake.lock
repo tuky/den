@@ -44,11 +44,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796619730,
-        "narHash": "sha256-oTnQZxyHhr3Gi29Qv6jkeM8pAI1H3qezzf3M7te2+pQ=",
+        "lastModified": 1796710576,
+        "narHash": "sha256-CtXp+8J+20o1ujJIWB8DDrRlKYeEKhdS8BHajrOI93E=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "b477e688fdb29844e805cc87dd2417875fbdb853",
+        "rev": "8eb1f6c4d3ab977a0d154dd4f057cdebefaacc1e",
         "type": "github"
       },
       "original": {
@@ -64,11 +64,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796313327,
-        "narHash": "sha256-OIN6UcyC5odlrQBIz22UXpcoLQuTDSCal0M0b1VybF8=",
+        "lastModified": 1796677025,
+        "narHash": "sha256-45uaU82NzHkCemFzR/vTgm8r5C8faXOSq9srfezdJUw=",
         "owner": "schpet",
         "repo": "linear-cli",
-        "rev": "c8d98b7b0189458644c7f624dfd4a081e3e3ec68",
+        "rev": "0bf8d52e507fc0658d36dbc0a41eedc3999734f7",
         "type": "github"
       },
       "original": {
@@ -143,7 +143,7 @@
     "sentry-release": {
       "flake": false,
       "locked": {
-        "narHash": "sha256-Oc8xr78X4BFbOljjvsnztSHUxlFUf6UkBXBAsUutLVw=",
+        "narHash": "sha256-NZrsCGhWmKvH7yRRStDqPBChNd/RquPKLE0WJ17nBRs=",
         "type": "file",
         "url": "https://release-registry.services.sentry.io/apps/sentry/latest"
       },
